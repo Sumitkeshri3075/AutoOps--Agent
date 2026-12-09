@@ -1,0 +1,6 @@
+{
+  "name": "AutoOps Commander",
+  "description": "Autonomous AI incident-response and workflow agent that detects issues, investigates root causes across tools, proposes fixes with human-in-the-loop approval, and verifies recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
